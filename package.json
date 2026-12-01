@@ -1,0 +1,10 @@
+{
+  "name": "gpa-mate",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/logic.test.js && node tests/advisor.test.js",
+    "e2e": "node tests/e2e.test.js"
+  }
+}
